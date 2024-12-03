@@ -2,14 +2,14 @@ Welcome to the Prometheus wiki!
 
 Prometheus is a collection of two recon scripts for Red Team and Web blackbox auditing:
 
-- Asset_discovery: a small script that allows to perform DNS asset discovery, Nuclei scans, determine used technologies, find known URLs, take screenshots of found web assets by combining the output of several tools.
-- Blackbox_audit: script that does a lot of blackbox tests (Ping, Nmap, DNS+DNSSec tests, sslscan + testssl) on a set of hosts you provide to the script.
+- **asset_discovery**: a small script that allows to perform DNS asset discovery, Nuclei scans, determine used technologies, find known URLs, take screenshots of found web assets by combining the output of several tools.
+- **blackbox_audit**: script that does a lot of blackbox tests (Ping, Nmap, DNS+DNSSec tests, sslscan + testssl) on a set of hosts you provide to the script.
 
 To start, check the [Installation](2.-Installation) page and the [Recommended User Guide](3.-User-Guide-‐-With-Docker-‐-Recommended) that describes the usage of the tool with a Docker container and a simple wrapper script.
 
 Alternatively you can check the [Not Recommended User Guide](4.-User-Guide-‐-Standalone-‐-Not-recommended) that describes the usage of the recon scripts without Docker container.
 
-## Asset_Discovery is using the following tools to generate its results
+## asset_discovery is using the following tools to generate its results
 **Subdomain Discovery**:
 - subfinder (https://github.com/projectdiscovery/subfinder)
 - findomain (https://github.com/Findomain/Findomain)
