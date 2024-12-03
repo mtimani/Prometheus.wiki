@@ -23,3 +23,16 @@ Alternatively you can check the [Not Recommended User Guide](4.-User-Guide-‐-S
 - webanalyze (https://github.com/rverton/webanalyze)
 - eyewitness (https://github.com/RedSiege/EyeWitness)
 - wafw00f (https://github.com/EnableSecurity/wafw00f)
+
+## blackbox_audit is using the following tools to generate its results
+- nslookup
+- dig
+- ping
+- nmap
+- testssl.sh (https://github.com/drwetter/testssl.sh)
+- ssh-audit (https://github.com/jtesta/ssh-audit)
+- httpmethods (https://github.com/ShutdownRepo/httpmethods)
+- gau (https://github.com/lc/gau)
+- webanalyze (https://github.com/rverton/webanalyze)
+- wafw00f (https://github.com/EnableSecurity/wafw00f)
+- gowitness (https://github.com/sensepost/gowitness)
